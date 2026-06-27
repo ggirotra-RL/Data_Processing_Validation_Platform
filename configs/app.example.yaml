@@ -1,0 +1,13 @@
+app:
+  name: Automated Data Processing & Validation Platform
+  environment: development
+
+pipeline:
+  source_api_url: mock://sample
+  storage_mode: local
+  validation_max_error_count: 50
+
+storage:
+  local_output_path: data/output/records.json
+  mongo_uri: mongodb://localhost:27017
+  mongo_db: data_platform
